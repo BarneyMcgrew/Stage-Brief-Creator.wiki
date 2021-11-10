@@ -29,8 +29,8 @@ __NOTE: The setting could be a filter which would allow for all target types to 
 | --- | --- |
 | IPSC Paper Target | All Disciplines |
 | IPSC Paper No Shoot Target | All Disciplines |
-| IPSC Rifle Paper Target | Rifle |
-| IPSC Rifle Paper No Shoot Target | Rifle |
+| IPSC Universal Paper Target | Rifle, Shotgun |
+| IPSC Universal Paper No Shoot Target | Rifle, Shotgun |
 | IPSC Mini Paper Target | All Disciplines |
 | IPSC Mini Paper No Shoot Target | All Disciplines |
 | IPSC Micro Paper Target | Mini-Rifle, Action Air |

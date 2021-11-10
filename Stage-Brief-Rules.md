@@ -1,11 +1,32 @@
-This page will dictate the rules and processes used when deciding on how a stage brief is to be dictated by the applet.
+This page will dictate the rules and processes used when deciding on how a stage brief is to be dictated by the applet. The information being used to assist with the creation of these rules are based on the official [IPSC stage information sheet](https://www.ipsc.org/pdf/MatchRegB.pdf) and past experience at Level 3 IPSC matches of varying degrees.
 
-###
-
-### Stage Number
+## Stage Number
 This factual detail is the first noteworthy item that is dictated by the Range Officer. This data will be input by the user and translated into a sentence that is dictated by the applet resource.
 
 > Data Type: Integer <br>
 > Data: "4"<br>
 > Resource: "Welcome to stage {data}!" <br>
 > Output: "Welcome to stage 4!"
+
+## Range Officer Introductions
+This detail is not an official part of the required stage information, however it is an etiquette presented by all ROs as part of the presentation of a stage. This information can be optional and omitted if necessary.
+
+> Data Type: List[String] <br>
+> Data: {"Derrick", "James", "Albert", "Meredith"} <br>
+> Resource: "My name is {data[0]} and I will be your RO for this stage. You will also have {data[1]} and {data[2]}... supporting me with this stage." <br>
+> Output: "My name is Derrick and I will be your RO for this stage. You will also have James, Albert and Meredith supporting me with this stage."
+
+## Targets (Type & Number)
+There are a number of specific details regarding targets that need to be addressed here. This is dependent on the type of discipline being used and hence will change based on a setting within the applet prior to reaching this segment of the user's input.
+
+
+
+### IPSC Target Types
+The following will be the target types that can be dictated, followed by a corresponding number. This will include the discipline of which the target type is expected to appear. 
+__NOTE: The setting could be a filter which would allow for all target types to be presented regardless of discipline.
+
+- IPSC Paper Target
+- IPSC Rifle Paper Target
+- IPSC Mini Paper Target
+- IPSC Micro Paper Target
+

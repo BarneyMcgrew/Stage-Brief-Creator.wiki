@@ -25,8 +25,13 @@ There are a number of specific details regarding targets that need to be address
 The following will be the target types that can be dictated, followed by a corresponding number. This will include the discipline of which the target type is expected to appear. 
 __NOTE: The setting could be a filter which would allow for all target types to be presented regardless of discipline.
 
-- IPSC Paper Target
-- IPSC Rifle Paper Target
-- IPSC Mini Paper Target
-- IPSC Micro Paper Target
-
+| Target Types | Valid Disciplines |
+| --- | --- |
+| IPSC Paper Target | All Disciplines |
+| IPSC Paper No Shoot Target | All Disciplines |
+| IPSC Rifle Paper Target | Rifle |
+| IPSC Rifle Paper No Shoot Target | Rifle |
+| IPSC Mini Paper Target | All Disciplines |
+| IPSC Mini Paper No Shoot Target | All Disciplines |
+| IPSC Micro Paper Target | Mini-Rifle, Action Air |
+| IPSC Micro Paper No Shoot Target | Mini-Rifle, Action Air |

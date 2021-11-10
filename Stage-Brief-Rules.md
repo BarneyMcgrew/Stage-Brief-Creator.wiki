@@ -38,7 +38,7 @@ __NOTE: The setting could be a filter which would allow for all target types to 
 
 **NOTE: IPSC Mini Paper Targets and IPSC Mini Poppers are called Action Air Paper Targets and Action Air Poppers under the Action Air discipline filter**
 
-Any and all targets can be iterated as no shoot variants when being iterated by the user.
+Any and all targets can be presented as no shoot variants when being iterated by the user.
 
 Included with the target types will be the ability to set whether a certain number of targets are bobbers (moving targets). If the target type is set as a bobber, a descriptor will be asked on how it is activated and by what (a generic description can be provided to streamline this detail). If so, the following options will be provided to help dictate the stage brief:
 - Disappearing

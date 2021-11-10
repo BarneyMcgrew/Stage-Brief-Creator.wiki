@@ -35,3 +35,10 @@ __NOTE: The setting could be a filter which would allow for all target types to 
 | IPSC Mini Paper No Shoot Target | All Disciplines |
 | IPSC Micro Paper Target | Mini-Rifle, Action Air |
 | IPSC Micro Paper No Shoot Target | Mini-Rifle, Action Air |
+| IPSC Popper Target | All Disciplines |
+| IPSC Popper No Shoot Target | All Disciplines |
+
+
+Included with the target types will be the ability to set whether a certain number of targets are bobbers (moving targets). If the target type is set as a bobber, a descriptor will be asked on how it is activated and by what (a generic description can be provided to streamline this detail). If so, the following options will be provided to help dictate the stage brief:
+- Disappearing
+- Non-disappearing

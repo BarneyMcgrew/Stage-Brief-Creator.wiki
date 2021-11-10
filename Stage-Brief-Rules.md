@@ -36,7 +36,7 @@ __NOTE: The setting could be a filter which would allow for all target types to 
 | IPSC Mini Popper Target | All Disciplines |
 | IPSC Metal Plate Target | All Disciplines |
 
-__NOTE: IPSC Mini Paper Targets and IPSC Mini Poppers are called Action Air Paper Targets and Action Air Poppers under the Action Air discipline filter
+**NOTE: IPSC Mini Paper Targets and IPSC Mini Poppers are called Action Air Paper Targets and Action Air Poppers under the Action Air discipline filter
 
 Any and all targets can be iterated as no shoot variants when being iterated by the user.
 

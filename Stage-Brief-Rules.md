@@ -42,3 +42,9 @@ Any and all targets can be presented as no shoot variants when being iterated by
 Included with the target types will be the ability to set whether a certain number of targets are bobbers (moving targets). If the target type is set as a bobber, a descriptor will be asked on how it is activated and by what (a generic description can be provided to streamline this detail). If so, the following options will be provided to help dictate the stage brief:
 - Disappearing
 - Non-disappearing
+
+## Number of scoring hits for paper target (Shotgun only)
+If the filter includes Shotgun discipline, the number of scoring hits per paper targets can be changed for each set of paper target types added. (This can also be an override for special stages that iterate only a single shot per target for example)
+
+## Minimum Rounds
+The stage brief requires the minimum number of rounds/shots to be declared for the stage. This number will be automatically generated based on the number of targets and types that are iterated above. This will include any changes to the number of scoring hits for paper targets (shotgun only).

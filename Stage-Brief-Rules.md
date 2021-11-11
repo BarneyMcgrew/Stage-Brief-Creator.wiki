@@ -32,6 +32,7 @@ __NOTE: The setting could be a filter which would allow for all target types to 
 | IPSC Mini Paper Target | All Disciplines |
 | IPSC Micro Paper Target | Mini-Rifle, Action Air |
 | IPSC A4/A Paper Target | All Disciplines |
+| IPSC A3/B Paper Target | All Disciplines |
 | IPSC Popper Target | All Disciplines |
 | IPSC Mini Popper Target | All Disciplines |
 | IPSC Metal Plate Target | All Disciplines |

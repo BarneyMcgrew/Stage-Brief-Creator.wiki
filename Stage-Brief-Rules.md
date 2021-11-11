@@ -66,4 +66,6 @@ This is the part of the stage brief that is mostly auto-generated based on the p
 ## Design Notes
 This part is the only part of the brief which is not auto generated at all. This custom field will just be an addition at the end of the stage brief.
 
+## COF Inspection/Walkthrough
+To assist with determining the amount of time given for a stage walkthrough for competitors. A default will be given depending on the course of fire type (short, medium, long). This is however overridable by the user if needed.
 

@@ -19,8 +19,6 @@ This detail is not an official part of the required stage information, however i
 ## Targets (Type & Number)
 There are a number of specific details regarding targets that need to be addressed here. This is dependent on the type of discipline being used and hence will change based on a setting within the applet prior to reaching this segment of the user's input.
 
-
-
 ### IPSC Target Types
 The following will be the target types that can be dictated, followed by a corresponding number. This will include the discipline of which the target type is expected to appear. 
 __NOTE: The setting could be a filter which would allow for all target types to be presented regardless of discipline.
